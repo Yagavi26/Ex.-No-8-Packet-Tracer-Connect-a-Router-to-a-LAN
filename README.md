@@ -118,5 +118,7 @@ ________________________________________<br>
 <img width="1919" height="1078" alt="image" src="https://github.com/user-attachments/assets/aebebd68-4adc-4e51-a39b-c8571ecbc73a" />
 
 #Result
+
+
 R1 and R2 were configured with correct IPv4 addresses and interface descriptions, links were brought up, routing tables showed connected networks, and end-to-end connectivity between PCs across the WAN link was verified using pings. The configurations were saved to NVRAM for persistence.<br>
 
