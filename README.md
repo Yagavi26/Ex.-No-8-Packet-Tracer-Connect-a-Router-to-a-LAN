@@ -1,5 +1,5 @@
 # Ex. No: 8   Packet Tracer: Connect a Router to a LAN
-# Date: ___________
+# Date: _26/11/2026_
 ________________________________________<br>
 # Objective
 Configure and verify router LAN/WAN interfaces in Cisco Packet Tracer and test end-to-end connectivity.<br>
@@ -15,6 +15,8 @@ ________________________________________<br>
 •	Copper straight-through cables for LAN links; Serial DCE/DTE cable for WAN link <br>
 ________________________________________<br>
 # Network Topology Diagram
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/7474a116-0148-46d9-9367-bf427ecb2e45" />
+
 
 Addressing Table (from activity)<br>
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -111,6 +113,10 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/1158dc8a-ad83-44a0-b284-73bd8d58a6b4" />
-# Result
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/5cf1a96c-b5cb-42b4-8848-92f4eee451b3" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/80116cae-7fb7-430b-88a3-1a55bf6993bf" />
+<img width="1919" height="1078" alt="image" src="https://github.com/user-attachments/assets/aebebd68-4adc-4e51-a39b-c8571ecbc73a" />
+
+#Result
 R1 and R2 were configured with correct IPv4 addresses and interface descriptions, links were brought up, routing tables showed connected networks, and end-to-end connectivity between PCs across the WAN link was verified using pings. The configurations were saved to NVRAM for persistence.<br>
 
