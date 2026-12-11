@@ -1,3 +1,4 @@
+~~~
 # Ex. No: 8   Packet Tracer: Connect a Router to a LAN
 # Date: _26/11/2026_
 ________________________________________<br>
@@ -121,4 +122,5 @@ ________________________________________<br>
 
 
 R1 and R2 were configured with correct IPv4 addresses and interface descriptions, links were brought up, routing tables showed connected networks, and end-to-end connectivity between PCs across the WAN link was verified using pings. The configurations were saved to NVRAM for persistence.<br>
+~~~
 
